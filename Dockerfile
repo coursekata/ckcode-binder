@@ -1,4 +1,4 @@
-FROM ghcr.io/coursekata/exercises-notebook:2026-09-25@sha256:5602ee30cd11b9611f91ad6b59e52dc8e1ea6d8cd93ffd972dc2ad6685a85916
+FROM ghcr.io/coursekata/exercises-notebook:2026-12-24@sha256:3e65310b4efb482a1b6f690bc2d46449ef4ade120fc920b5bb924a0c93f36d3f
 
 USER root
 COPY --chown=${NB_UID}:${NB_GID} Rprofile.site /opt/ck/Rprofile.ckcode
